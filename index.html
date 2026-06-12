@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span>G</span>
+    </a>
+    <div class="nav-search">
+      <input type="text" placeholder="Buscar jogos...">
+      <button>🔍</button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Descobrir</a></li>
+      <li><a href="#">Navegar</a></li>
+      <li><a href="#">Novidades</a></li>
+      <li><a href="contato.html" class="nav-contato">Contato</a></li>
+    </ul>
+    <button class="btn-entrar">Entrar</button>
+  </nav>
+
+  <!-- ═══════════════════════════════
+       HERO: OFERTAS
+  ════════════════════════════════ -->
+  <section class="hero">
+    <h2 class="section-title">Ofertas</h2>
+
+    <div class="hero-inner">
+
+      <!-- SLIDER MAIOR -->
+      <div class="slider-wrap">
+        <button class="slider-arrow left" onclick="moverSlider(-1)">&#60;</button>
+
+        <div class="slider">
+          <div class="slide active">
+            <img src="img/irmao.png" alt="Irmão Grande e Brasileiro">
+            <div class="slide-info">
+              <span class="slide-nome">Irmão Grande &amp; Brasileiro</span>
+              <span class="slide-preco">R$ 9,90</span>
+            </div>
+          </div>
+          <div class="slide active">
+            <img src="img/mario.jpg" alt="Mario">
+            <div class="slide-info">
+              <span class="slide-nome">Mario e a turminha</span>
+              <span class="slide-preco">R$ 119,90</span>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="img/mine.jpg" alt="Minecraft">
+            <div class="slide-info">
+              <span class="slide-nome">Minecraft Java &amp; Bedrock</span>
+              <span class="slide-preco">R$ 39,90</span>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="img/clash.jpg" alt="Clash Royale">
+            <div class="slide-info">
+              <span class="slide-nome">Clash Royale</span>
+              <span class="slide-preco">Grátis</span>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="img/moto.jpg" alt="Moto X3M">
+            <div class="slide-info">
+              <span class="slide-nome">Moto X3M</span>
+              <span class="slide-preco">R$ 19,90</span>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="img/fireboy.jpg" alt="Fireboy & Watergirl">
+            <div class="slide-info">
+              <span class="slide-nome">Fireboy &amp; Watergirl</span>
+              <span class="slide-preco">R$ 14,90</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="slider-arrow right" onclick="moverSlider(1)">&#62;</button>
+      </div>
+
+      <!-- TEXTO + DOTS -->
+      <div class="hero-right">
+        <div class="hero-text">
+          <p>Jogos baratos pelo<br>preço justo</p>
+        </div>
+        <div class="slider-dots" id="dots"></div>
+        <button class="btn-hero">Ver todas as ofertas &gt;</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       MAIS VENDIDOS
+  ════════════════════════════════ -->
+  <section class="mais-vendidos">
+    <h2 class="section-title vendidos-title">Mais<br>vendidos &gt;</h2>
+
+    <div class="produtos-grid">
+      <div class="produto-card">
+        <img src="img/mine.jpg" alt="Minecraft">
+        <div class="produto-info">
+          <span class="produto-nome">Minecraft</span>
+          <span class="produto-preco">R$ 39,90</span>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="img/stumble.jpg" alt="Stumble">
+        <div class="produto-info">
+          <span class="produto-nome">Stumble guys</span>
+          <span class="produto-preco">R$ 349,90</span>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="img/bar.jpg" alt="Bar">
+        <div class="produto-info">
+          <span class="produto-nome">Bar maker</span>
+          <span class="produto-preco">R$ 0,90</span>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="img/clash.jpg" alt="Clash Royale">
+        <div class="produto-info">
+          <span class="produto-nome">Clash Royale</span>
+          <span class="produto-preco">Grátis</span>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="img/moto.jpg" alt="Moto X3M">
+        <div class="produto-info">
+          <span class="produto-nome">Moto X3M</span>
+          <span class="produto-preco">R$ 19,90</span>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="img/fireboy.jpg" alt="Fireboy & Watergirl">
+        <div class="produto-info">
+          <span class="produto-nome">Fireboy &amp; Watergirl</span>
+          <span class="produto-preco">R$ 14,90</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="produtos-abaixo">(Produtos abaixo)</p>
+  </section>
+
+  <!-- ═══════════════════════════════
+       DESTAQUES DA SEMANA
+  ════════════════════════════════ -->
+  <section class="destaques">
+    <h2 class="section-title">Destaques da Semana</h2>
+    <div class="destaques-grid">
+
+      <div class="destaque-card grande">
+        <img src="img/mine.jpg" alt="Minecraft">
+        <div class="destaque-overlay">
+          <span class="destaque-tag">🔥 Mais vendido</span>
+          <span class="destaque-nome">Minecraft Java &amp; Bedrock</span>
+          <span class="destaque-preco">R$ 39,90</span>
+          <button class="btn-comprar">Comprar agora</button>
+        </div>
+      </div>
+
+      <div class="destaque-card">
+        <img src="img/clash.jpg" alt="Clash Royale">
+        <div class="destaque-overlay">
+          <span class="destaque-tag">🆓 Grátis</span>
+          <span class="destaque-nome">Clash Royale</span>
+          <span class="destaque-preco">Grátis</span>
+          <button class="btn-comprar">Jogar agora</button>
+        </div>
+      </div>
+
+      <div class="destaque-card">
+        <img src="img/irmao.png" alt="Irmão Grande">
+        <div class="destaque-overlay">
+          <span class="destaque-tag">🇧🇷 Nacional</span>
+          <span class="destaque-nome">Irmão Grande &amp; Brasileiro</span>
+          <span class="destaque-preco">R$ 9,90</span>
+          <button class="btn-comprar">Comprar agora</button>
+        </div>
+      </div>
+
+      <div class="destaque-card">
+        <img src="img/moto.jpg" alt="Moto X3M">
+        <div class="destaque-overlay">
+          <span class="destaque-tag">🏍️ Ação</span>
+          <span class="destaque-nome">Moto X3M</span>
+          <span class="destaque-preco">R$ 19,90</span>
+          <button class="btn-comprar">Comprar agora</button>
+        </div>
+      </div>
+
+      <div class="destaque-card">
+        <img src="img/fireboy.jpg" alt="Fireboy & Watergirl">
+        <div class="destaque-overlay">
+          <span class="destaque-tag">👫 Co-op</span>
+          <span class="destaque-nome">Fireboy &amp; Watergirl</span>
+          <span class="destaque-preco">R$ 14,90</span>
+          <button class="btn-comprar">Comprar agora</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       CATEGORIAS
+  ════════════════════════════════ -->
+  <section class="categorias">
+    <h2 class="section-title">Navegar por Categoria</h2>
+    <div class="cat-grid">
+      <div class="cat-item">🗡️<span>Ação</span></div>
+      <div class="cat-item">🧩<span>Puzzle</span></div>
+      <div class="cat-item">🏎️<span>Corrida</span></div>
+      <div class="cat-item">⚔️<span>RPG</span></div>
+      <div class="cat-item">🎯<span>Tiro</span></div>
+      <div class="cat-item">⚽<span>Esportes</span></div>
+      <div class="cat-item">👾<span>Arcade</span></div>
+      <div class="cat-item">🌍<span>Aventura</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       BANNER PROMO
+  ════════════════════════════════ -->
+  <section class="banner-promo">
+    <div class="banner-promo-inner">
+      <div class="banner-promo-txt">
+        <h3>🎮 Crie sua conta e ganhe</h3>
+        <p>R$ 10,00 de desconto na primeira compra!</p>
+      </div>
+      <button class="btn-banner">Cadastrar grátis &gt;</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">&#169; Copyright — GameStore 2026</span>
+    <div class="footer-sociais">
+      <a href="#" class="social-btn">f</a>
+      <a href="#" class="social-btn">t</a>
+      <a href="#" class="social-btn">in</a>
+    </div>
+  </footer>
+
+  <script>
+    let atual = 0;
+    const slides = document.querySelectorAll('.slide');
+    const total  = slides.length;
+
+    // Criar dots
+    const dotsWrap = document.getElementById('dots');
+    slides.forEach((_, i) => {
+      const d = document.createElement('span');
+      d.className = 'dot' + (i === 0 ? ' ativo' : '');
+      d.onclick = () => irPara(i);
+      dotsWrap.appendChild(d);
+    });
+
+    function atualizarDots() {
+      document.querySelectorAll('.dot').forEach((d, i) => {
+        d.classList.toggle('ativo', i === atual);
+      });
+    }
+
+    function irPara(idx) {
+      slides[atual].classList.remove('active');
+      atual = idx;
+      slides[atual].classList.add('active');
+      atualizarDots();
+    }
+
+    function moverSlider(dir) {
+      irPara((atual + dir + total) % total);
+    }
+
+    setInterval(() => moverSlider(1), 4000);
+  </script>
+</body>
+</html>

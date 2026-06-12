@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameStore — Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span>G</span>
+    </a>
+    <div class="nav-search">
+      <input type="text" placeholder="Buscar jogos...">
+      <button>🔍</button>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#">Descobrir</a></li>
+      <li><a href="#">Navegar</a></li>
+      <li><a href="#">Novidades</a></li>
+      <li><a href="contato.html" class="nav-contato active">Contato</a></li>
+    </ul>
+    <button class="btn-entrar">Entrar</button>
+  </nav>
+
+  <!-- CONTATO -->
+  <main class="contato-main">
+
+    <h1 class="contato-titulo">Fale Conosco</h1>
+    <p class="contato-sub">Dúvidas, sugestões ou suporte? Estamos aqui para ajudar!</p>
+
+    <div class="contato-grid">
+
+      <!-- FORMULÁRIO -->
+      <div class="form-box">
+        <h2>📨 Enviar Mensagem</h2>
+
+        <form id="form" onsubmit="enviar(event)">
+          <div class="campo">
+            <label>NOME *</label>
+            <input type="text" id="nome" placeholder="Seu nome" required>
+          </div>
+          <div class="campo">
+            <label>E-MAIL *</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="campo">
+            <label>ASSUNTO *</label>
+            <select id="assunto" required>
+              <option value="" disabled selected>Selecione um assunto</option>
+              <option>Suporte técnico</option>
+              <option>Problema com compra</option>
+              <option>Reembolso</option>
+              <option>Sugestão de jogo</option>
+              <option>Parceria</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label>MENSAGEM *</label>
+            <textarea id="mensagem" placeholder="Descreva sua dúvida ou mensagem..." required></textarea>
+          </div>
+          <button type="submit" class="btn-enviar" id="btn-enviar">
+            Enviar Mensagem 🎮
+          </button>
+        </form>
+
+        <div id="sucesso" class="form-sucesso" style="display:none;">
+          <p>✅ Mensagem enviada!<br>Respondemos em até 24h. 🎮</p>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="info-col">
+
+        <div class="info-card">
+          <h3>📬 Contato Direto</h3>
+          <p>📧 suporte@gamestore.com.br</p>
+          <p>💬 Chat ao vivo (disponível no horário abaixo)</p>
+          <p>📞 (51) 99999-0000</p>
+        </div>
+
+        <div class="info-card">
+          <h3>🕐 Horário de Atendimento</h3>
+          <div class="horarios">
+            <span>Segunda a Sexta</span><span>9h às 18h</span>
+            <span>Sábado</span><span>9h às 14h</span>
+            <span>Domingo e Feriados</span><span>Fechado</span>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>❓ Perguntas Frequentes</h3>
+          <div class="faq">
+            <div class="faq-item">
+              <strong>Como recebo meu jogo após a compra?</strong>
+              <p>A chave de ativação é enviada para o e-mail cadastrado em até 5 minutos.</p>
+            </div>
+            <div class="faq-item">
+              <strong>Posso pedir reembolso?</strong>
+              <p>Sim! Até 14 dias após a compra, desde que o jogo não tenha sido ativado.</p>
+            </div>
+            <div class="faq-item">
+              <strong>Quais formas de pagamento aceitam?</strong>
+              <p>Pix, cartão de crédito/débito e boleto bancário.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">&#169; Copyright — GameStore 2026</span>
+    <div class="footer-sociais">
+      <a href="#" class="social-btn">f</a>
+      <a href="#" class="social-btn">t</a>
+      <a href="#" class="social-btn">in</a>
+    </div>
+  </footer>
+
+  <script>
+    function enviar(e) {
+      e.preventDefault();
+      let btn = document.getElementById('btn-enviar');
+      btn.textContent = 'Enviando...';
+      btn.disabled = true;
+      setTimeout(() => {
+        document.getElementById('form').style.display = 'none';
+        document.getElementById('sucesso').style.display = 'block';
+      }, 1200);
+    }
+  </script>
+</body>
+</html>
